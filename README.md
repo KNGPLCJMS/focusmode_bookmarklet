@@ -24,3 +24,7 @@ To see the timer, simply click on the popup in the bottom left corner.
 The bookmarklet simply creates a html div and a predesigned html popup.
 It positions itself at a fixed point.
 The timer is only is only stored until refresh to avoid potential safety features on most modern browsers
+
+## Credits/Tech used
+- Made with vanilla JS
+- Cleaned up and formatted by a code beautifier 
