@@ -1,6 +1,7 @@
 # Focus Mode Bookmarklet
 > A simple js bookmarklet that prevents spending too much time on a website
-
+## Overview
+This bookmarklet is meant for people who need to use sites like youtube.com but want to avoid getting addicted and spending too much time on it.
 ## Features
 - Basic Timer
 - Grayscale effect
