@@ -19,7 +19,8 @@ Click on the bookmarklet.
 On the popup, click your desired time.
 Click hide-the page should be grayscale.
 To see the timer, simply click on the popup in the bottom left corner.
-!!REFRESHING WILL RESET TIMER!!
+
+**!!REFRESHING WILL RESET TIMER!!**
 ## How it works
 The bookmarklet simply creates a html div and a predesigned html popup.
 It positions itself at a fixed point.
